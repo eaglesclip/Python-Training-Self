@@ -1,0 +1,5 @@
+print('hello world, i love pnthon!')
+print('This is first module and fourth lecture on python!')
+print('Today is Tuesday')
+print('6th of June 2026')
+print('I want to learn Python and i am starting today')
